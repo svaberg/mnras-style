@@ -1,0 +1,12 @@
+
+
+#Ignore vscode AI rules
+.github/instructions/codacy.instructions.md
+__pycache__/
+*.py[cod]
+.DS_Store
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out

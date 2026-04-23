@@ -1,7 +1,7 @@
 [project]
 name = "mnras_style"
 version = "0.1.0"
-description = "Small shared MNRAS plotting helpers and stylesheet"
+description = "Bundled Matplotlib style file with LaTeX layout constants"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = ["matplotlib"]
@@ -14,4 +14,4 @@ build-backend = "setuptools.build_meta"
 packages = ["mnras_style"]
 
 [tool.setuptools.package-data]
-mnras_style = ["mnras_matplotlibrc"]
+mnras_style = ["mnras.mplstyle"]
